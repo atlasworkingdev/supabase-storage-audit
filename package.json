@@ -1,0 +1,29 @@
+{
+  "name": "supabase-storage-audit",
+  "version": "1.0.0",
+  "description": "Audit Supabase Storage: public buckets holding private files, upload and delete policies that let anyone touch anyone's files, missing size and type limits.",
+  "type": "module",
+  "bin": {
+    "supabase-storage-audit": "bin/supabase-storage-audit.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "supabase",
+    "storage",
+    "rls",
+    "security",
+    "uploads",
+    "buckets",
+    "audit"
+  ],
+  "license": "MIT"
+}
