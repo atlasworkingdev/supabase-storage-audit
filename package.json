@@ -2,6 +2,15 @@
   "name": "supabase-storage-audit",
   "version": "1.0.0",
   "description": "Audit Supabase Storage: public buckets holding private files, upload and delete policies that let anyone touch anyone's files, missing size and type limits.",
+  "keywords": [
+    "supabase",
+    "storage",
+    "rls",
+    "security",
+    "uploads",
+    "buckets",
+    "audit"
+  ],
   "type": "module",
   "bin": {
     "supabase-storage-audit": "bin/supabase-storage-audit.js"
@@ -16,14 +25,13 @@
   "engines": {
     "node": ">=18"
   },
-  "keywords": [
-    "supabase",
-    "storage",
-    "rls",
-    "security",
-    "uploads",
-    "buckets",
-    "audit"
-  ],
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://github.com/atlasworkingdev/supabase-storage-audit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atlasworkingdev/supabase-storage-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/atlasworkingdev/supabase-storage-audit/issues"
+  }
 }
