@@ -29,7 +29,7 @@ Buckets are read from `insert into storage.buckets` statements and `storage.crea
 No install needed and no dependencies. You need Node.js 18 or newer.
 
 ```bash
-npx github:atlasworkingdev/supabase-storage-audit 
+npx github:atlasworkingdev/supabase-storage-audit
 ```
 
 Or clone it and run it directly:
